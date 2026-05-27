@@ -1,1 +1,3 @@
 Añadido UI
+
+Corrección de Errores
